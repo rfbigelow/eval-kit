@@ -1,0 +1,21 @@
+# Build output (make build, make release)
+/bin/
+/dist/
+
+# Test and coverage artifacts
+*.test
+*.out
+coverage.html
+
+# Local environment / credentials
+.env
+.env.*
+
+# Claude Code: commit shared config, ignore machine-local settings
+.claude/settings.local.json
+.claude/state/
+
+# OS / editor noise
+.DS_Store
+.idea/
+.vscode/
